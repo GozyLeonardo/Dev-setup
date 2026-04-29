@@ -9,7 +9,7 @@ My WSL2 development environment - terminal config, dotfiles, and offline-first s
 
 ## Why this exists
 Most dev setup guides assume stable power and internet.
-This one doesn't. Built for Lagos. Works everywhere.
+This one doesn't. Built for Nigerian developers. Works everywhere.
 
 ## Full setup story
 [How I Set Up a Military-Grade Dev Environment in Lagos on Zero Budget](https://lawrencenwuzor.hashnode.dev)
